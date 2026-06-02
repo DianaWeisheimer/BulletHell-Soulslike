@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0e9b25a624260b4db895029a926b41f, type: 3}
+  m_Name: DummyBasicAttack
+  m_EditorClassIdentifier: 
+  animationTrigger: Attack0
+  scalingStat: 6
+  scalingMultiplier: 0.5
+  projectileSpawns:
+  - projectileData: {fileID: 11400000, guid: 6e719e687e1d79a44b57538596ea1e56, type: 2}
+    spawnOffset: {x: 0, y: 1.11, z: 0}
+    directionMode: 1
+    spreadAngle: 0

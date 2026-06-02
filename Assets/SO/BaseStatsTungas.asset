@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c520d192b3f4de543b476158c7cf31db, type: 3}
+  m_Name: BaseStatsTungas
+  m_EditorClassIdentifier: 
+  health: 1200
+  stamina: 500
+  mana: 300
+  vitality: 25
+  endurance: 25
+  arcane: 25
+  strength: 40
+  dexterity: 30
+  umbra: 35
+  lumen: 10

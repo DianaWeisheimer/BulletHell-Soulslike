@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a88c33676e9279e4780b030b60a17f8e, type: 3}
+  m_Name: Enemy Combat Attack
+  m_EditorClassIdentifier: 
+  attackDuration: {x: 2, y: 10}
+  meleeAttackRange: 8
+  meleeMoveRange: 2
+  attackDelay: {x: 1, y: 1.5}
+  maxAttackCombo: 1
+  randomAttacks: 0
+  canHeavyAttack: 0
+  heavyAttackChance: 0
+  attackMoveSpeed: 12
+  attackAcceleration: 16
+  disengageRange: 15
+  orbitRadius: 3
+  orbitSpeed: 12
+  randomizeOrbitDirection: 1
+  separationStrength: 2

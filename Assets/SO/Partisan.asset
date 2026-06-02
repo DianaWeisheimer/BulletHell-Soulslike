@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e3dae588fe0fe2458083222c13b980b, type: 3}
+  m_Name: Partisan
+  m_EditorClassIdentifier: 
+  itemName: Partisan
+  stackable: 0
+  itemCategory: 0
+  statBonus:
+    health:
+      modifier: 0
+      multiplier: 0
+    mana:
+      modifier: 0
+      multiplier: 0
+    stamina:
+      modifier: 0
+      multiplier: 0
+    vitality:
+      modifier: 0
+      multiplier: 0
+    endurance:
+      modifier: 0
+      multiplier: 0
+    arcane:
+      modifier: 0
+      multiplier: 0
+    strength:
+      modifier: 0
+      multiplier: 0
+    dexterity:
+      modifier: 0
+      multiplier: 0
+    physicalDefense:
+      modifier: 0
+      multiplier: 0
+  weaponObject: {fileID: 1237797092251905169, guid: 2193c79f7557043439a798b8721f51f9, type: 3}
+  animations: {fileID: 0}
+  physicalDamage: {x: 250, y: 300}
+  trueDamage: {x: 0, y: 0}
+  critChance: 5
+  scaleStrength: 1
+  scaleDexterity: 1
+  category: 0

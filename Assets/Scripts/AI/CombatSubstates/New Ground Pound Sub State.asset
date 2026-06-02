@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87a4dc35d590052459e48ca666b86523, type: 3}
+  m_Name: New Ground Pound Sub State
+  m_EditorClassIdentifier: 
+  jumpAnimationTrigger: GroundPound
+  spawnRadialSlashes: 1
+  slashDefinitionIndex: 1
+  slashCount: 16
+  spawnDonut: 0
+  donutPrefab: {fileID: 5919095291333360671, guid: ae7bdde82da38104a810ac375d9264d0, type: 3}
+  donutDamage: 20
+  donutPoiseDamage: 30
+  donutDelay: 0.15
+  maxDuration: 4

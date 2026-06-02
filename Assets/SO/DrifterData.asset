@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01c1ac65f8f65ec4ca74737418855c8c, type: 3}
+  m_Name: DrifterData
+  m_EditorClassIdentifier: 
+  attacks:
+  - {fileID: 11400000, guid: bc874924e3d5c404793b5393bfe93b18, type: 2}
+  characterName: Dummy
+  baseStats: {fileID: 11400000, guid: 819e7825ef3f5d645a0dc771cd2ff98f, type: 2}
+  characterType: 1
+  characterModel: {fileID: 5499926637011017021, guid: 68e968448115145489634ad879f5d6cc, type: 3}
+  brain: {fileID: 8076379344745104464, guid: ed7e61ee70e342c47a63d6b69d987cf3, type: 3}
+  xpReward: 100
+  xPCointainer: {fileID: 1701464706479108838, guid: b4f8b91dd4ca24342912b189a1b357fd, type: 3}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3df2e57e89ff9b94c94a826f21313edf, type: 3}
+  m_Name: PartisanProjectile
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 6516067221419713398, guid: 30f2ee125bf34f64fbdc27535765e0c3, type: 3}
+  speed: 52
+  lifetime: 0.16
+  damages:
+  - 70
+  - 0
+  hitParticle: {fileID: 0}
